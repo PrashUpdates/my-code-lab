@@ -1,0 +1,56 @@
+/* Slider container */
+.container {
+  padding: 2rem;
+}
+
+/* Slider wrapper */
+.slider-wrapper {
+  position: relative;
+  max-width: 100rem;
+  margin: 0 auto;
+}
+
+/* Main slider */
+.slider {
+  display: flex;
+  aspect-ratio: 16/9;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  box-shadow: 0 1.5rem 3rem -0.75rem hsla(0%, 0%, 0%, 0.25);
+  border-radius: 0.5rem;
+}
+
+/* Slider images */
+.slider img {
+  flex: 1 0 100%;
+  scroll-snap-align: start;
+  object-fit: cover;
+}
+
+/* Navigation dots */
+.slider-nav {
+  display: flex;
+  column-gap: 1rem;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 0.75rem;
+  z-index: 1;
+}
+
+/* Navigation dot */
+.slider-nav a {
+  width: 0.5rem;
+  height: 0.5rem;
+  background: #fff;
+  border-radius: 50%;
+  opacity: 0.75;
+  transition: opacity ease 250ms;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Dot hover effect */
+.slider-nav a:hover {
+  opacity: 1;
+}
