@@ -22,7 +22,3 @@ Each ball moves in a different direction to create a continuous loading animatio
 - CSS3
 - CSS Animations
 - CSS Custom Properties
-
-## 🎯 Purpose
-
-Created to practice **CSS positioning, animations, keyframes, and custom properties** while building a reusable loading component.
