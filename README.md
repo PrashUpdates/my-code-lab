@@ -61,4 +61,4 @@ Welcome to **Builds**! This repository serves as a centralized hub for all my mi
 
 * **Easy Calculator** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Calculator)
 
-* **Project Name 3** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Folder%20Name)
+* **Image Slider** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Image%20Slider)
