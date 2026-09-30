@@ -2,9 +2,11 @@
 
 A clean and smooth **automatic infinite image slider** built using pure HTML, CSS, and JavaScript.
 
-![HTML](https://img.shields.io/badge/HTML-5-orange?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-3-blue?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow?style=for-the-badge&logo=javascript&logoColor=black)
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45"/>
+</p>
 
 ![Responsive](https://img.shields.io/badge/Responsive-Yes-success?style=flat-square)
 ![Auto Slide](https://img.shields.io/badge/Auto--Slide-Enabled-purple?style=flat-square)
