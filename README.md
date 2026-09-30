@@ -58,5 +58,5 @@ Welcome to **Builds**! This repository serves as a centralized hub for all my mi
 ### 🛸<span>&nbsp;Showcase</span>
 
 * **Infinite Scroller** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Infinite%20Scroller)
-* **Project Name 2** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Folder%20Name)
+* **Calculator** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Calculator%20)
 * **Project Name 3** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Folder%20Name)
