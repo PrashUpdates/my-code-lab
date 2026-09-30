@@ -8,9 +8,6 @@ A clean and smooth **automatic infinite image slider** built using pure HTML, CS
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45"/>
 </p>
 
-![Responsive](https://img.shields.io/badge/Responsive-Yes-success?style=flat-square)
-![Auto Slide](https://img.shields.io/badge/Auto--Slide-Enabled-purple?style=flat-square)
-![Infinite Loop](https://img.shields.io/badge/Infinite--Loop-Enabled-blue?style=flat-square)
 
 ## ✨ Features
 
