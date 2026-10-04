@@ -10,7 +10,6 @@ A simple light/dark mode theme toggle button built using HTML, CSS, and JavaScri
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45" alt="JavaScript" />
 </p>
 
----
 
 ## ✨ Features
 
@@ -19,7 +18,6 @@ A simple light/dark mode theme toggle button built using HTML, CSS, and JavaScri
 - 🎨 Modern & Minimal UI Design
 - 📱 Fully Responsive Layout
 
----
 
 ## 🚀 Built With
 
@@ -27,6 +25,5 @@ A simple light/dark mode theme toggle button built using HTML, CSS, and JavaScri
 - CSS3
 - JavaScript (DOM Manipulation)
 
----
 
 ⭐ Beginner-friendly UI project.
