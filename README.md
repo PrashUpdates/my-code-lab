@@ -55,10 +55,23 @@ Welcome to **Builds**! This repository serves as a centralized hub for all my mi
 
 ---
 
+
 ### 🛸<span>&nbsp;Showcase</span>
 
-* **Infinite Scroller** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Infinite%20Scroller)
+* **Counters, Calculators & Utilities** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Counters,%20Calculators%20&%20Utilities)
 
-* **Easy Calculator** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Calculator)
+* **Feedback, Cards & Accordions** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Feedback,%20Cards%20&%20Accordions)
 
-* **Image Slider** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Image%20Slider)
+* **Forms & Input Elements** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Forms%20&%20Input%20Elements)
+
+* **Interactions & Hover Effects** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Interactions%20&%20Hover%20Effects)
+
+* **Interactive States & Switches** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Interactive%20States%20&%20Switches)
+
+* **Loaders & Spinners** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Loaders%20&%20Spinners)
+
+* **Micro-Interactions & Hover Effects** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Micro-Interactions%20&%20Hover%20Effects)
+
+* **Mini-Projects & Layouts** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Mini-Projects%20&%20Layouts)
+
+* **Sliders & Continuous Feeds** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Sliders%20&%20Continuous%20Feeds)
