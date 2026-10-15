@@ -58,7 +58,7 @@ Welcome to **Builds**! This repository serves as a centralized hub for all my mi
 
 ### 🛸<span>&nbsp;Showcase</span>
 
-* **Navigation, Components** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Navigation,%20Components%20&%20)
+* **Navigation, Components** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Navigation,%20&20%Components)
 
 * **Counters, Calculators & Utilities** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Counters,%20Calculators%20&%20Utilities)
 
