@@ -19,7 +19,7 @@ let previousBtn = document.querySelector(".previous");
 
 let currentIndex = 0;
 
-/* question 1 */
+/* question 1. */
 const Jupiter = true;
 const Wrong = true;
 
