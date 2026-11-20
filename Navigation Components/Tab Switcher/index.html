@@ -1,14 +1,41 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title></title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tab Switcher</title>
+  <link rel="stylesheet" href="app.css">
 </head>
 
 <body>
-  
+  <div class="container">
+    <nav class="nav-links">
+      <a id="home" href="#">Home</a>
+      <a id="about" href="#">About</a>
+      <a id="details" href="#">Details</a>
+    </nav>
+
+    <div class="pages">
+      <div class="page1 active">
+        <h3>This is Home</h3>
+        <p>home page content</p>
+      </div>
+
+      <div class="page2">
+        <h3>This is About</h3>
+        <p>about page content</p>
+      </div>
+
+      <div class="page3">
+        <h3>This is Details</h3>
+        <p>details page content</p>
+      </div>
+
+    </div>
+  </div>
+
+  <script defer src="main.js"></script>
 </body>
 
 </html>
