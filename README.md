@@ -58,6 +58,8 @@ Welcome to **Builds**! This repository serves as a centralized hub for all my mi
 
 ### 🛸<span>&nbsp;Showcase</span>
 
+**Components**
+
 * **Navigation Components** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Navigation%20Components)
 
 * **Counters, Calculators & Utilities** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Counters,%20Calculators%20&%20Utilities)
@@ -77,3 +79,19 @@ Welcome to **Builds**! This repository serves as a centralized hub for all my mi
 * **Mini-Projects & Layouts** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Mini-Projects%20&%20Layouts)
 
 * **Sliders & Continuous Feeds** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Sliders%20&%20Continuous%20Feeds)
+
+
+**Clones**
+
+
+* **Spotify** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Spotify%20Premium)
+
+* **Netflix** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Netflix%20Premium)
+
+
+**Mini Projects**
+
+
+* **Spotify** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Spotify%20Premium)
+
+* **Netflix** — [<img src="https://img.shields.io/badge/Open_Folder-007bff?style=flat-square&logo=github&logoColor=white" height="20" align="center" />](./Netflix%20Premium)
