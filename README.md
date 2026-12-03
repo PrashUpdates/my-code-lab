@@ -4,12 +4,6 @@
 
 **Components, clones and mini-projects, all in one lab.**
 
-<a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,sqlite,git,github,vscode&perline=5" />
-</a>
-
-
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html" width="48" height="48" />&nbsp;
   <img src="https://skillicons.dev/icons?i=css" width="48" height="48" />&nbsp;
@@ -23,11 +17,6 @@
   <img src="https://skillicons.dev/icons?i=github" width="48" height="48" />&nbsp;
   <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" />
 </p>
-
-
-
-
-
 
 &nbsp;
 
