@@ -20,12 +20,15 @@
 
 ## 🎯 Overview
 
-Welcome to **My Code Lab**, my one place for everything I build while learning frontend development.
+Welcome to **My Code Lab**, my one place for everything I build while learning web development.
 
-It started with UI components and now also holds **app clones and interactive mini-projects**. Everything here is written by me with almost zero AI help, and the repo keeps growing as I learn.
+It started with a few UI components and has grown into a collection of **reusable components, app clones and interactive mini-projects**. Everything here is written by me with almost zero AI help, and the repo keeps growing with every new thing I learn.
+
+This repository is mainly home to **frontend projects**. My backend projects live in their own separate repositories on my [GitHub profile](https://github.com/PrashUpdates), so head over there if you want to see those.
 
 > [!TIP]
 > **Plug & Play:** Every folder is self-contained. Copy any folder into your project and it just works.
+
 
 ---
 
