@@ -8,7 +8,7 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,sqlite,git,github,vscode&perline=5" />
 </a>
 
-<br>
+</br>
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-Yes-brightgreen?style=for-the-badge&logo=github)
 ![Made With Passion](https://img.shields.io/badge/Made%20With-Passion-ff69b4?style=for-the-badge)
