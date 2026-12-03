@@ -8,6 +8,27 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,sqlite,git,github,vscode&perline=5" />
 </a>
 
+
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=sqlite" width="48" height="48" />&nbsp;
+  <img src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png" width="48" height="48" alt="REST API" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" />
+</p>
+
+
+
+
+
+
 &nbsp;
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-Yes-brightgreen?style=for-the-badge&logo=github)
