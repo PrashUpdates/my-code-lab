@@ -41,7 +41,6 @@ This repository is mainly home to **frontend projects**. My backend projects liv
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="28"/> | **JavaScript (ES6+)** | DOM, state logic and interactivity. |
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="28"/> | **React** | Component-based apps. |
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="28"/> | **Tailwind CSS** | Utility-first, responsive styling. |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="28"/> | **Bootstrap** | Quick responsive layouts. |
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="28"/> | **SQLite** | Database-driven projects. |
 | <img src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png" width="28"/> | **REST APIs** | Projects that fetch live data, like the upcoming Weather App. |
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="28"/> | **Git & GitHub** | Version control and hosting. |
