@@ -2,7 +2,7 @@
 
 # 🧪 MY CODE LAB
 
-**Everything I build, by hand. Components, clones and mini-projects.**
+**Components, clones and mini-projects, all in one lab.**
 
 <a href="https://skillicons.dev">
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,sqlite,git,github,vscode&perline=5" />
@@ -11,7 +11,7 @@
 <br/><br/>
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-Yes-brightgreen?style=for-the-badge&logo=github)
-![Built By Hand](https://img.shields.io/badge/Built%20By-Hand-ff69b4?style=for-the-badge)
+![Made With Passion](https://img.shields.io/badge/Made%20With-Passion-ff69b4?style=for-the-badge)
 ![Frontend](https://img.shields.io/badge/Focus-Frontend-007bff?style=for-the-badge)
 
 </div>
