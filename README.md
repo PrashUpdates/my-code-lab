@@ -18,7 +18,6 @@
   <img src="https://skillicons.dev/icons?i=vscode" width="48" height="48" />
 </p>
 
-&nbsp;
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-Yes-brightgreen?style=for-the-badge&logo=github)
 ![Made With Passion](https://img.shields.io/badge/Made%20With-Passion-ff69b4?style=for-the-badge)
