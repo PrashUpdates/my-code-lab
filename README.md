@@ -2,10 +2,10 @@
 
 # 🧪 MY CODE LAB
 
-**A hand-built vault of UI components, app clones and mini-projects, crafted with almost zero AI.**
+**Everything I build, by hand. Components, clones and mini-projects.**
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,sqlite,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,bootstrap,sqlite,git,github,vscode&perline=5" />
 </a>
 
 <br/><br/>
@@ -13,7 +13,6 @@
 ![Maintained](https://img.shields.io/badge/Maintained%3F-Yes-brightgreen?style=for-the-badge&logo=github)
 ![Built By Hand](https://img.shields.io/badge/Built%20By-Hand-ff69b4?style=for-the-badge)
 ![Frontend](https://img.shields.io/badge/Focus-Frontend-007bff?style=for-the-badge)
-![PRs](https://img.shields.io/badge/PRs-Welcome-orange?style=for-the-badge)
 
 </div>
 
@@ -21,26 +20,28 @@
 
 ## 🎯 Overview
 
-Welcome to **My Code Lab**, the one place for everything I build while learning frontend development.
+Welcome to **My Code Lab**, my one place for everything I build while learning frontend development.
 
-It started as a small collection of UI components. Today it holds **reusable components, clones of popular apps, and interactive mini-projects**, all written by me, with almost no AI help. Every project is a lesson in HTML, CSS and JavaScript fundamentals, and the repo grows as I do.
+It started with UI components and now also holds **app clones and interactive mini-projects**. Everything here is written by me with almost zero AI help, and the repo keeps growing as I learn.
 
 > [!TIP]
-> **Plug & Play:** Component folders are self-contained. Copy any folder into your project and it works, with no extra dependencies.
+> **Plug & Play:** Every folder is self-contained. Copy any folder into your project and it just works.
 
 ---
 
 ## 🪐 Tech Stack
 
-| Icon | Technology | Use Case |
+| Icon | Technology | Where I use it |
 | :---: | :--- | :--- |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="28"/> | **HTML5** | Semantic structure, accessibility and modern markup. |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="28"/> | **CSS3** | Flexbox, Grid, animations, keyframes and glassmorphism. |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="28"/> | **JavaScript (ES6+)** | DOM manipulation, state logic, modules and interactivity. |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="28"/> | **React** | Component-based UIs, hooks and state management. |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="28"/> | **Tailwind CSS** | Utility-first styling and rapid, responsive layouts. |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="28"/> | **Bootstrap** | Responsive grid and ready-made UI components. |
-| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="28"/> | **SQLite** | Lightweight database for data-driven projects. |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="28"/> | **HTML5** | Semantic structure and accessibility. |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="28"/> | **CSS3** | Flexbox, Grid, animations and glassmorphism. |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="28"/> | **JavaScript (ES6+)** | DOM, state logic and interactivity. |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="28"/> | **React** | Component-based apps. |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="28"/> | **Tailwind CSS** | Utility-first, responsive styling. |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="28"/> | **Bootstrap** | Quick responsive layouts. |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="28"/> | **SQLite** | Database-driven projects. |
+| <img src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png" width="28"/> | **REST APIs** | Projects that fetch live data, like the upcoming Weather App. |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="28"/> | **Git & GitHub** | Version control and hosting. |
 
 ---
 
@@ -48,16 +49,9 @@ It started as a small collection of UI components. Today it holds **reusable com
 
 ```text
 📦 my-code-lab
- ┣ 📂 Components
- ┃ ┣ 📂 Navigation Components
- ┃ ┣ 📂 Counters, Calculators & Utilities
- ┃ ┗ 📂 ...
- ┣ 📂 Clones
- ┃ ┣ 📂 Spotify Premium
- ┃ ┗ 📂 Netflix Premium
- ┣ 📂 Mini Projects
- ┃ ┣ 📂 Mini Quiz App
- ┃ ┗ 📂 To-Do List
+ ┣ 📂 components
+ ┣ 📂 clones
+ ┣ 📂 mini-projects
  ┗ 📜 README.md
 ```
 
@@ -67,101 +61,48 @@ It started as a small collection of UI components. Today it holds **reusable com
 
 ### 🧩 Components
 
-Reusable UI elements you can drop straight into your own projects.
-
 | Category | Folder |
 | :--- | :---: |
-| Navigation Components | [Open](./Navigation%20Components) |
-| Counters, Calculators & Utilities | [Open](./Counters,%20Calculators%20&%20Utilities) |
-| Feedback, Cards & Accordions | [Open](./Feedback,%20Cards%20&%20Accordions) |
-| Forms & Input Elements | [Open](./Forms%20&%20Input%20Elements) |
-| Interactions & Hover Effects | [Open](./Interactions%20&%20Hover%20Effects) |
-| Interactive States & Switches | [Open](./Interactive%20States%20&%20Switches) |
-| Loaders & Spinners | [Open](./Loaders%20&%20Spinners) |
-| Micro-Interactions & Hover Effects | [Open](./Micro-Interactions%20&%20Hover%20Effects) |
-| Mini-Projects & Layouts | [Open](./Mini-Projects%20&%20Layouts) |
-| Sliders & Continuous Feeds | [Open](./Sliders%20&%20Continuous%20Feeds) |
+| Navigation Components | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./components/navigation%20components) |
+| Counters, Calculators & Utilities | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./components/counters,%20calculators%20and%20utilities) |
+| Feedback, Cards & Accordions | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./components/feedback,%20cards%20and%20accordions) |
+| Forms & Input Elements | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./components/forms%20and%20input%20elements) |
+| Interactions & Hover Effects | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./components/interactions%20and%20hover%20effects) |
+| Interactive States & Switches | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./components/interactive%20states%20and%20switches) |
+| Loaders & Spinners | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./components/loaders%20and%20spinners) |
+| Micro-Interactions & Hover Effects | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./components/micro-interactions%20and%20hover%20effects) |
+| Sliders & Continuous Feeds | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./components/sliders%20and%20continuous%20feeds) |
 
 ### 🎬 Clones
 
-Replicas of popular apps, built to practice layout, responsiveness and real-world UI patterns.
-
-| Project | Description | Folder |
-| :--- | :--- | :---: |
-| 🎵 **Spotify Premium** | Music player UI clone with a sidebar, playlists and player controls. | [Open](./Spotify%20Premium) |
-| 🍿 **Netflix Premium** | Streaming homepage clone with hero banner and content rows. | [Open](./Netflix%20Premium) |
+| Project | Folder |
+| :--- | :---: |
+| 🎵 **Spotify** | [<img src="https://img.shields.io/badge/Open-1DB954?style=flat-square&logo=spotify&logoColor=white" height="20"/>](./clones/spotify%20premium) |
+| 🍿 **Netflix** | [<img src="https://img.shields.io/badge/Open-E50914?style=flat-square&logo=netflix&logoColor=white" height="20"/>](./clones/netflix%20premium) |
 
 ### 🚀 Mini Projects
 
-Practical, interactive apps built to practice JavaScript logic and DOM skills.
-
-| Project | Description | Folder |
-| :--- | :--- | :---: |
-| 🧠 **Mini Quiz App** | Multiple-choice quiz with score tracking. | [Open](./Mini%20Quiz%20App) |
-| ✅ **To-Do List** | Add, complete and delete tasks. | [Open](./To-Do%20List) |
-| 🌦️ **Weather App** | *Coming soon:* live weather by city using an API. | *Soon* |
-
----
-
-## ⚙️ Backend & API Setup
-
-Some projects (like the upcoming **Weather App**) use external APIs or a local database.
-
-### 🔑 API Integrations
-
-| Project | API | Purpose |
-| :--- | :--- | :--- |
-| 🌦️ Weather App | *e.g. OpenWeatherMap* | Fetch live weather data by city name. |
-
-Setup steps:
-
-1. Create a free account on the API provider and copy your key.
-2. Add a `.env` file in the project folder:
-   ```env
-   API_KEY=your_api_key_here
-   ```
-3. Never commit your key. Make sure `.env` is listed in `.gitignore`.
-
-### 🗄️ Database (SQLite)
-
-Database-driven projects use SQLite, so no server is needed. The database lives in a single file inside the project folder.
-
-```bash
-# Example: open the database file
-sqlite3 database.db
-```
+| Project | Folder |
+| :--- | :---: |
+| 🧠 **Mini Quiz App** | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./mini-projects/mini-quiz%20app) |
+| ✅ **To-Do App** | [<img src="https://img.shields.io/badge/Open-007bff?style=flat-square&logo=github&logoColor=white" height="20"/>](./mini-projects/to-do%20app) |
+| 🌦️ **Weather App** (API) | *Coming soon* |
 
 ---
 
 ## 🚀 Getting Started
 
 ```bash
-# 1. Clone the repository
 git clone https://github.com/PrashUpdates/my-code-lab.git
-
-# 2. Open any project folder
-cd my-code-lab/"Spotify Premium"
-
-# 3. Open index.html in your browser (or use Live Server in VS Code)
+cd my-code-lab
 ```
 
----
-
-## 🗺️ Roadmap
-
-- [x] UI components collection
-- [x] Spotify and Netflix clones
-- [x] Mini Quiz App and To-Do List
-- [ ] Weather App with API integration
-- [ ] React and Tailwind projects
-- [ ] Database-driven project with SQLite
+Open any folder's `index.html` in your browser (or use Live Server in VS Code).
 
 ---
-
-## 🤝 Contributing
-
-Ideas and suggestions are welcome! Open an issue or send a pull request.
 
 ## 👨‍💻 Author
 
-**Prashant** ([@PrashUpdates](https://github.com/PrashUpdates)). If this repo helped you, a ⭐ is much appreciated!
+**Prashant** · [@PrashUpdates](https://github.com/PrashUpdates)
+
+If you like this repo, a ⭐ means a lot!
