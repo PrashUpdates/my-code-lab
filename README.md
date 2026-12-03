@@ -12,7 +12,7 @@
 
 ![Maintained](https://img.shields.io/badge/Maintained%3F-Yes-brightgreen?style=for-the-badge&logo=github)
 ![Made With Passion](https://img.shields.io/badge/Made%20With-Passion-ff69b4?style=for-the-badge)
-![Frontend](https://img.shields.io/badge/Focus-Frontend-007bff?style=for-the-badge)
+![Always Learning](https://img.shields.io/badge/Always-Learning-007bff?style=for-the-badge)
 
 </div>
 
