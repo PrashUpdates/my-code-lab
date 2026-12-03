@@ -44,6 +44,7 @@ This repository is mainly home to **frontend projects**. My backend projects liv
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlite/sqlite-original.svg" width="28"/> | **SQLite** | Database-driven projects. |
 | <img src="https://cdn-icons-png.flaticon.com/512/2165/2165004.png" width="28"/> | **REST APIs** | Projects that fetch live data, like the upcoming Weather App. |
 | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="28"/> | **Git & GitHub** | Version control and hosting. |
+| <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" width="28"/> | **VS Code** | My everyday code editor. |
 
 ---
 
